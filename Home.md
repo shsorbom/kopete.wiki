@@ -1,2 +1,2 @@
-# Welcome to the kopete MAtrix wiki!
+# Welcome to the kopete Matrix wiki!
 This will be a place to store random notes about integrating matrix support into kopete. The project will use libqmatrixclient (aka, libquotient) to speak the matrix chat protocol If you would like to help me in this effort, please see the TODO page on this wiki
